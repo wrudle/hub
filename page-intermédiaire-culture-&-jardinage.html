@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Culture &amp; jardinage — Rudy Wittemann</title>
+    <meta name="description" content="Projets culturels de Rudy Wittemann : livres anciens numérisés, jardinage d'hier et d'aujourd'hui." />
+    <style>
+      :root {
+        font-family: "Linux Biolinum", "Biolinum", Georgia, "Segoe UI", system-ui, serif;
+        color: #241b2e;
+        background: #f6f3f8;
+        line-height: 1.6;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      header {
+        background: #6a1e7c;
+        color: #f9f4fb;
+        padding: 2.2rem 1.5rem 1.8rem;
+        text-align: center;
+      }
+      header h1 { margin: 0 0 0.4rem; font-size: 1.7rem; font-weight: 700; }
+      header p { margin: 0; opacity: 0.85; max-width: 40rem; margin-inline: auto; }
+      .retour {
+        display: inline-block;
+        margin-top: 1.2rem;
+        color: #f9f4fb;
+        text-decoration: none;
+        font-size: 0.9rem;
+        border: 1px solid rgba(249, 244, 251, 0.5);
+        border-radius: 999px;
+        padding: 0.3rem 1rem;
+        transition: background 0.15s ease;
+      }
+      .retour:hover { background: rgba(249, 244, 251, 0.15); }
+      main { max-width: 50rem; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+      .intro {
+        background: #ffffff;
+        border: 1px solid #e6dcee;
+        border-radius: 8px;
+        padding: 1rem 1.2rem;
+        margin-bottom: 1.5rem;
+        color: #5d5468;
+        font-size: 0.95rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #6a1e7c;
+        border-bottom: 2px solid #ddd0e6;
+        padding-bottom: 0.4rem;
+      }
+      .carte {
+        display: block;
+        background: #ffffff;
+        border: 1px solid #e6dcee;
+        border-left: 4px solid #6a1e7c;
+        border-radius: 8px;
+        padding: 1rem 1.2rem;
+        margin: 0.9rem 0;
+        text-decoration: none;
+        color: inherit;
+        transition: box-shadow 0.15s ease, transform 0.15s ease;
+      }
+      .carte:hover { box-shadow: 0 4px 14px rgba(106, 30, 124, 0.22); transform: translateY(-2px); }
+      .carte strong { color: #6a1e7c; display: block; font-size: 1.05rem; }
+      .carte span { color: #5d5468; font-size: 0.92rem; }
+      .tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        border-radius: 999px;
+        padding: 0.15rem 0.6rem;
+        margin-top: 0.5rem;
+        background: #efe4f4;
+        color: #6a1e7c;
+      }
+      .tag.github { background: #eaeaea; color: #333; }
+      .bientot {
+        background: #ffffff;
+        border: 1px dashed #cfc0da;
+        border-radius: 8px;
+        padding: 1rem 1.2rem;
+        margin: 0.9rem 0;
+        color: #8b8194;
+        font-size: 0.95rem;
+      }
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        color: #8b8194;
+        font-size: 0.85rem;
+        border-top: 1px solid #e6dcee;
+      }
+      footer a { color: #6a1e7c; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>📚 Culture &amp; jardinage</h1>
+      <p>Redonner vie à des textes et savoirs d'autrefois : livres du domaine public numérisés, retranscrits et enrichis, du potager de 1900 à aujourd'hui.</p>
+      <a class="retour" href="index.html">← Retour à l'accueil</a>
+    </header>
+
+    <main>
+      <div class="intro">
+        ℹ️ Les livres présentés sont dans le domaine public ; les retranscriptions sont librement consultables et améliorables en collaboration.
+      </div>
+
+      <!-- ============================== -->
+      <!-- TRAME : une carte par projet   -->
+      <!-- Copier-coller le bloc <a class="carte"> -->
+      <!-- et remplir href, titre, texte, tag -->
+      <!-- ============================== -->
+
+      <h2>Livres numérisés</h2>
+
+      <a class="carte" href="https://wrudle.github.io/le-potager-moderne/" target="_blank" rel="noopener">
+        <strong>Le Potager moderne — Alfred Gressent (v. 1900)</strong>
+        <span>Intégralité du livre retranscrite : 1 048 pages, 178 gravures, recherche plein texte, calendrier des cultures, calculateurs d'époque, relecture collaborative.</span>
+        <span class="tag github">GitHub Pages</span>
+      </a>
+
+      <div class="bientot">Emplacement réservé pour un prochain livre ou projet culturel.</div>
+    </main>
+
+    <footer>
+      Page intermédiaire — les liens ci-dessus mènent vers chaque projet.<br />
+      <a href="index.html">Accueil</a>
+    </footer>
+  </body>
+</html>

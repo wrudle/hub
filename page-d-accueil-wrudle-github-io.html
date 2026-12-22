@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rudy Wittemann — Mes projets</title>
+    <meta name="description" content="Page d'accueil des projets de Rudy Wittemann : aide au travail, engagement citoyen, culture et jardinage." />
+    <style>
+      :root {
+        font-family: "Linux Biolinum", "Biolinum", Georgia, "Segoe UI", system-ui, serif;
+        color: #241b2e;
+        background: #f6f3f8;
+        line-height: 1.6;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      header {
+        background: #6a1e7c;
+        color: #f9f4fb;
+        padding: 3rem 1.5rem 2.5rem;
+        text-align: center;
+      }
+      header h1 { margin: 0 0 0.4rem; font-size: 2rem; font-weight: 700; }
+      header p { margin: 0; opacity: 0.85; max-width: 40rem; margin-inline: auto; }
+      main { max-width: 50rem; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+      section { margin-bottom: 2.5rem; }
+      h2 {
+        font-size: 1.15rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #6a1e7c;
+        border-bottom: 2px solid #ddd0e6;
+        padding-bottom: 0.4rem;
+      }
+      .carte {
+        display: block;
+        background: #ffffff;
+        border: 1px solid #e6dcee;
+        border-left: 4px solid #6a1e7c;
+        border-radius: 8px;
+        padding: 1rem 1.2rem;
+        margin: 0.9rem 0;
+        text-decoration: none;
+        color: inherit;
+        transition: box-shadow 0.15s ease, transform 0.15s ease;
+      }
+      .carte:hover { box-shadow: 0 4px 14px rgba(106, 30, 124, 0.22); transform: translateY(-2px); }
+      .carte strong { color: #6a1e7c; display: block; font-size: 1.05rem; }
+      .carte span { color: #5d5468; font-size: 0.92rem; }
+      .tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        border-radius: 999px;
+        padding: 0.15rem 0.6rem;
+        margin-top: 0.5rem;
+        background: #efe4f4;
+        color: #6a1e7c;
+      }
+      .tag.vercel { background: #e8ebf7; color: #3b4a9c; }
+      .tag.umap { background: #f3e9e6; color: #9c503b; }
+      .bientot {
+        background: #ffffff;
+        border: 1px dashed #c9c5b8;
+        border-radius: 8px;
+        padding: 1rem 1.2rem;
+        margin: 0.9rem 0;
+        color: #8a8677;
+        font-size: 0.95rem;
+      }
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        color: #8b8194;
+        font-size: 0.85rem;
+        border-top: 1px solid #e6dcee;
+      }
+      footer a { color: #6a1e7c; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Rudy Wittemann</h1>
+      <p>Bienvenue. Cette page regroupe mes projets en ligne : outils d'aide au travail, initiatives citoyennes et coups de cœur culturels. Chaque projet vit sur l'hébergement qui lui convient.</p>
+    </header>
+
+    <main>
+      <section id="aide-au-travail">
+        <h2>🛠️ Aide au travail</h2>
+        <a class="carte" href="aide-au-travail.html">
+          <strong>Les outils d'aide au travail</strong>
+          <span>Pipelines de conversion de données (Excel → JSON/GeoJSON), applications web. Choisissez l'outil qui vous convient.</span>
+        </a>
+      </section>
+
+      <section id="citoyen">
+        <h2>🤝 Citoyen</h2>
+        <a class="carte" href="citoyen.html">
+          <strong>Les initiatives citoyennes</strong>
+          <span>Cartographie des panneaux d'affichage libre en Isère, vie locale, information utile à tous.</span>
+        </a>
+      </section>
+
+      <section id="culture">
+        <h2>📚 Culture &amp; jardinage</h2>
+        <a class="carte" href="culture-jardinage.html">
+          <strong>Culture &amp; jardinage</strong>
+          <span>Livres anciens numérisés et retranscrits, dont Le Potager moderne d'Alfred Gressent (1 048 pages, 178 gravures, relecture collaborative).</span>
+        </a>
+      </section>
+
+      <section id="perso">
+        <h2>💬 Perso</h2>
+        <a class="carte" href="perso.html">
+          <strong>Projets personnels</strong>
+          <span>Engagements, écrits, expérimentations en préparation.</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      Hébergé sur GitHub Pages · Les outils interactifs sont déployés sur Vercel<br />
+      <a href="https://bsky.app/profile/wrudle.bsky.social" target="_blank" rel="noopener">@wrudle.bsky.social</a>
+    </footer>
+  </body>
+</html>
